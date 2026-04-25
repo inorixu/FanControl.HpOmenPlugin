@@ -1,0 +1,13 @@
+# Build artifacts
+bin/
+obj/
+
+# Visual Studio
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+.vs/
+
+# Logs
+*.log
