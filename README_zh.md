@@ -13,6 +13,11 @@
 
 ## 🙏 参考项目
 
+本项目在开发过程中使用了以下 AI 工具辅助：
+
+- **[opencode](https://opencode.ai)** - 用于软件工程任务的交互式 CLI 工具
+- **Qwen 3.6 Plus** - 用于代码生成和审查的 AI 模型
+
 本项目在开发过程中参考了以下项目的代码或线索：
 
 1. **开发参考**: 最初通过 **[fanControl (Giacomix02)](https://github.com/Giacomix02/fanControl)** 了解到 OmenHwCtl，从而得以完成本插件。
