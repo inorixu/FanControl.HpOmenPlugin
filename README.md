@@ -14,6 +14,11 @@ I created this because **OMEN Gaming Hub** was consuming an unusual amount of VR
 
 ## 🙏 Acknowledgements
 
+This project was developed with the assistance of AI tools:
+
+- **[opencode](https://opencode.ai)** - Interactive CLI tool for software engineering tasks
+- **Qwen 3.6 Plus** - AI model for code generation and review
+
 This project was developed with reference to the following projects:
 
 1. **Development Reference**: Found the underlying OmenHwCtl project via **[fanControl (Giacomix02)](https://github.com/Giacomix02/fanControl)**.
